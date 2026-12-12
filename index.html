@@ -5,16 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0b0d">
   <title>THE IND BOOK PUBLICATIONS</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
   <header class="topbar">
-    <a class="brand" href="#"><span class="brand-mark">I</span><span>THE IND BOOK <b>PUBLICATIONS</b><small>STORIES BEYOND IMAGINATION</small></span></a>
-    <nav><a href="#home">Home</a><a href="#catalogue">Books</a><a href="#about">About</a></nav>
+    <a class="brand" href="#">
+      <span class="brand-mark">I</span>
+      <span>
+        THE IND BOOK <b>PUBLICATIONS</b>
+        <small>STORIES BEYOND IMAGINATION</small>
+      </span>
+    </a>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#catalogue">Books</a>
+      <a href="#about">About</a>
+    </nav>
+
     <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
   </header>
 
@@ -22,44 +39,169 @@
     <section class="hero" id="home">
       <div class="hero-copy">
         <p class="eyebrow"><span></span> A WORLD OF STORIES</p>
+
         <h1>Every book opens<br> a <em>new universe.</em></h1>
-        <p class="hero-text">Discover mysteries, explore magical worlds and find stories that stay with you long after the last page.</p>
-        <a class="gold-btn" href="#catalogue">EXPLORE THE LIBRARY <span>↗</span></a>
+
+        <p class="hero-text">
+          Discover mysteries, explore magical worlds and find stories
+          that stay with you long after the last page.
+        </p>
+
+        <a class="gold-btn" href="#catalogue">
+          EXPLORE THE LIBRARY <span>↗</span>
+        </a>
       </div>
+
       <div class="hero-art" aria-label="Decorative illustration of a glowing open book">
-        <div class="moon"></div><div class="book-glow"></div>
-        <div class="open-book"><div class="page left-page"></div><div class="page right-page"></div><div class="book-spine"></div></div>
-        <div class="spark s1">✦</div><div class="spark s2">✧</div><div class="spark s3">✦</div>
+        <div class="moon"></div>
+        <div class="book-glow"></div>
+
+        <div class="open-book">
+          <div class="page left-page"></div>
+          <div class="page right-page"></div>
+          <div class="book-spine"></div>
+        </div>
+
+        <div class="spark s1">✦</div>
+        <div class="spark s2">✧</div>
+        <div class="spark s3">✦</div>
       </div>
-      <div class="hero-foot"><span>INDEPENDENT STORIES</span><span>EST. 2026</span><span>READ · IMAGINE · DISCOVER</span></div>
+
+      <div class="hero-foot">
+        <span>INDEPENDENT STORIES</span>
+        <span>EST. 2026</span>
+        <span>READ · IMAGINE · DISCOVER</span>
+      </div>
     </section>
 
     <section class="catalogue section" id="catalogue">
-      <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>Explore the <em>library.</em></h2></div><p class="muted">Choose a shelf. Your next favourite story might be waiting.</p></div>
-      <div class="tools"><label class="search-wrap">⌕ <input id="searchInput" type="search" placeholder="Search books or authors..."></label><select id="genreFilter" aria-label="Filter by genre"><option value="all">All categories</option><option>Mystery</option><option>Thriller</option><option>Fantasy</option><option>Adventure</option><option>Poetry</option></select></div>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2>Explore the <em>library.</em></h2>
+        </div>
+
+        <p class="muted">
+          Choose a shelf. Your next favourite story might be waiting.
+        </p>
+      </div>
+
+      <div class="tools">
+        <label class="search-wrap">
+          ⌕
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search books or authors..."
+          >
+        </label>
+
+        <select id="genreFilter" aria-label="Filter by genre">
+          <option value="all">All categories</option>
+          <option>Mystery</option>
+          <option>Thriller</option>
+          <option>Fantasy</option>
+          <option>Adventure</option>
+          <option>Poetry</option>
+        </select>
+      </div>
+
       <div id="shelves"></div>
     </section>
 
-    <section class="about section" id="about"><p class="eyebrow">OUR LITTLE CORNER</p><h2>Made for the love<br>of <em>good stories.</em></h2><p>THE IND BOOK PUBLICATIONS is a growing home for imagination. Browse the collection, open a book to learn more, and check back as new titles are added.</p><div class="about-line"><span>CURATED WITH CARE</span><span>BUILT FOR READERS</span><span>MORE STORIES COMING SOON</span></div></section>
+    <section class="about section" id="about">
+      <p class="eyebrow">OUR LITTLE CORNER</p>
+
+      <h2>Made for the love<br>of <em>good stories.</em></h2>
+
+      <p>
+        THE IND BOOK PUBLICATIONS is a growing home for imagination.
+        Browse the collection, open a book to learn more, and check back
+        as new titles are added.
+      </p>
+
+      <div class="about-line">
+        <span>CURATED WITH CARE</span>
+        <span>BUILT FOR READERS</span>
+        <span>MORE STORIES COMING SOON</span>
+      </div>
+    </section>
   </main>
 
-  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">I</span><span>THE IND BOOK <b>PUBLICATIONS</b><small>STORIES BEYOND IMAGINATION</small></span></a><span>© 2026 THE IND BOOK PUBLICATIONS</span></footer>
+  <footer>
+    <a class="brand footer-brand" href="#">
+      <span class="brand-mark">I</span>
+      <span>
+        THE IND BOOK <b>PUBLICATIONS</b>
+        <small>STORIES BEYOND IMAGINATION</small>
+      </span>
+    </a>
+
+    <span>© 2026 THE IND BOOK PUBLICATIONS</span>
+  </footer>
 
   <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
-    <article class="book-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <article
+      class="book-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
       <button class="close-btn" id="closeModal" aria-label="Close">×</button>
-      <div class="modal-cover" id="modalCover"><span>IND<br>BOOKS</span></div>
+
+      <div class="modal-cover" id="modalCover">
+        <span>IND<br>BOOKS</span>
+      </div>
+
       <div class="modal-info">
-        <p class="eyebrow" id="modalGenre">MYSTERY</p><h2 id="modalTitle">Book title</h2>
+        <p class="eyebrow" id="modalGenre">MYSTERY</p>
+
+        <h2 id="modalTitle">Book title</h2>
+
         <p class="byline" id="modalAuthor">By Author</p>
+
         <p id="modalDescription"></p>
+
         <div class="meta" id="modalMeta"></div>
-        <div class="language-row"><span>DESCRIPTION LANGUAGE</span><div class="language-switch"><button class="lang active" data-lang="en">English</button><button class="lang" data-lang="hi">हिन्दी</button></div></div>
-        <a class="download-btn" id="downloadBtn" href="downloads/The_13th_Door_Chapter_1.pdf" download>DOWNLOAD CHAPTER 1 <span>↓</span></a>
-        <p class="download-note" id="downloadNote">Book file coming soon. Check back for the release.</p>
+
+        <div class="language-row">
+          <span>DESCRIPTION LANGUAGE</span>
+
+          <div class="language-switch">
+            <button class="lang active" data-lang="en">English</button>
+            <button class="lang" data-lang="hi">हिन्दी</button>
+          </div>
+        </div>
+
+        <div class="download-section">
+          <p class="eyebrow">DOWNLOAD YOUR CHAPTER</p>
+
+          <a
+            class="download-btn"
+            id="downloadBtn"
+            href="downloads/The_13th_Door_Chapter_1.pdf"
+            download
+          >
+            DOWNLOAD ENGLISH CHAPTER 1 <span>↓</span>
+          </a>
+
+          <a
+            class="download-btn"
+            id="downloadHindiBtn"
+            href="downloads/The_13th_Door_Chapter_1_Hindi.pdf"
+            download
+          >
+            DOWNLOAD HINDI CHAPTER 1 <span>↓</span>
+          </a>
+        </div>
+
+        <p class="download-note" id="downloadNote">
+          Available in English and Hindi PDF formats.
+        </p>
       </div>
     </article>
   </div>
+
   <script src="script.js"></script>
 </body>
 </html>
